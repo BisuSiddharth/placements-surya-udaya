@@ -1,0 +1,105 @@
+🧠 🟢 Level 1 (Must-Do Basics – Strengthen Core)
+
+You should be super comfortable with these next:
+
+1. Matrix Transpose
+
+👉 Convert rows ↔ columns
+
+In-place (square matrix)
+Extra matrix version
+
+💡 Pattern: swapping indices
+
+2. Check Identity Matrix
+
+A matrix where:
+
+diagonal = 1
+all other elements = 0
+3. Check Symmetric Matrix
+
+👉 A[i][j] == A[j][i]
+
+💡 Very common interview question
+
+4. Diagonal Sum
+Primary diagonal sum
+Secondary diagonal sum
+5. Row Sum / Column Sum
+
+Find:
+
+max row sum
+max column sum
+🟡 Level 2 (Interview Standard Problems 🔥)
+
+Now you start seeing patterns.
+
+6. Rotate Matrix 90° clockwise
+
+Very important question
+
+Steps conceptually:
+
+transpose
+reverse rows
+7. Search in Sorted Matrix
+
+Matrix sorted row-wise + column-wise
+
+💡 Optimized approach starts from top-right
+
+8. Spiral Traversal
+
+Print matrix in spiral order
+
+Pattern:
+
+boundary shrinking problem
+9. Set Matrix Zeroes
+
+If element = 0:
+
+set entire row + column = 0
+
+💡 Trick: use markers or first row/column
+
+10. Boundary Traversal
+
+Print only edges of matrix
+
+🔴 Level 3 (Advanced Patterns 🚀)
+
+These are real interview differentiators.
+
+11. Matrix Exponentiation
+
+Used in:
+
+Fibonacci
+DP optimization
+
+💡 fast power of matrices
+
+12. Number of Islands (Matrix BFS/DFS)
+
+Grid traversal problem:
+
+1 = land
+0 = water
+
+💡 graph disguised as matrix
+
+13. Largest Island Area
+
+DFS/BFS flood fill
+
+14. Path Finding in Grid
+shortest path (BFS)
+obstacles
+15. Matrix Chain Multiplication (DP)
+
+(Not literal matrix grid, but matrix concept)
+
+💡 very important DP problem
